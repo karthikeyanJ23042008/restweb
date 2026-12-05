@@ -28,7 +28,7 @@ Validate the HTML code.
 Publish the website in Localhost.
 
 ## PROGRAM:
-'''
+
 home.html
 
 
@@ -435,7 +435,7 @@ p
     height: 200px; 
     margin: 20px; 
 }
-```
+
 
 
 ## OUTPUT:
