@@ -28,9 +28,8 @@ Validate the HTML code.
 Publish the website in Localhost.
 
 ## PROGRAM:
-
+```
 home.html
-
 
 <html>
 <head >
@@ -56,7 +55,8 @@ home.html
     <div class="footer">&copy; KARTHIKEYAN J (26009634)</div>
 </body>
 </html>
-
+```
+```
 home.css
 
 body {
@@ -119,7 +119,8 @@ p
     height: 100vh;
     margin:0; 
 }
-
+```
+```
 menu.html
 
 
@@ -159,7 +160,8 @@ menu.html
   <div class="footer">&copy; KARTHIKEYAN J (26009634)</div>
 </body>
 </html>
-
+```
+```
 menu.css
 
 
@@ -232,7 +234,8 @@ p
     padding: 50px;
     text-align: center;
 }
-
+```
+```
 admin.html
 
 <html>
@@ -259,7 +262,8 @@ admin.html
 <div class="footer">&copy; KARTHIKEYAN J (26009634)</div>
 </body>
 </html>
-
+```
+```
 admin.css
 
 body 
@@ -343,7 +347,8 @@ p
     height: 200px; 
     margin: 20px; 
 }
-
+```
+```
 contact.html
 
 <html>
@@ -370,7 +375,8 @@ contact.html
   <div class="footer">&copy; KARTHIKEYAN J (26009634)</div>
 </body>
 </html>
-
+```
+```
 contact.css
 
 body 
@@ -436,7 +442,7 @@ p
     margin: 20px; 
 }
 
-
+```
 
 ## OUTPUT:
 
